@@ -13,3 +13,6 @@ Welcome to the project-group-careless-crayfish wiki!
 
 1. [Functiaon Structure and Project Structure Design](/Design-Document.md)
 1. [Technical Design](/Technical-Documentation.md)
+
+# Development Documents
+[Development & Deployment Instruction](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/blob/main/README.md)
