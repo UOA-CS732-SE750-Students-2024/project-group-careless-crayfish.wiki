@@ -4,6 +4,7 @@
 
 Figure 1 presents a detailed breakdown of our program's core components: user authentication, recommendation, voting, sharing, user interface, backend management, and system testing modules. Each module is meticulously crafted to cater to specific functional requirements, ensuring a seamless and intuitive user experience.
 
+![figure1](images/Design-Document.md/1.png)
 figure1. Functional Structure Diagram
 
 ## Information Structure
@@ -11,7 +12,7 @@ figure1. Functional Structure Diagram
 These information types represent various aspects of user interaction with the software and the data that needs to be processed for software backend management and maintenance. This information requires storage and management through a well-designed database and backend logic.
 
 
-
+![figure2](images/Design-Document.md/2.png)
 figure2. Information Structure Diagram
 
 ## Product Structure
@@ -27,5 +28,5 @@ Voting and Result Display: Users can access the voting function module through t
 Sharing and Collaboration: Users can input the content of their votes into the sharing function module. This module enables users to create shareable links for their questionnaires, allowing others to participate in voting or viewing the results.
 
 
-
+![figure3](images/Design-Document.md/3.png)
 figure3. Product Structure Diagram
