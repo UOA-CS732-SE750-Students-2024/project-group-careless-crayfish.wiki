@@ -10,6 +10,10 @@ We will use Jira for issue-tracking and these below are the meetings we will hav
 
 1. Refinement where we give points to tasks, define dor, dod and acceptance criteria, refine BAU tickets.
 
+# Timeline
+![project roadmap and timelines](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/b06fccfc-2313-409d-8936-a615c9202f07)
+
+
 # Definition of Ready
 
 1. Can this ticket be worked on now, any dependencies?
