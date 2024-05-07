@@ -7,5 +7,6 @@ In Iteration 3, we optimized the process logic of this project based on Iteratio
 ![image](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/0225e657-3701-47b6-81ec-e3b8fc02678f)
 figure10.  Interaction sketch of Iteration 3 vote function
 
+## comment function
 ![image](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/c6cce2cc-7387-4ee0-b5ea-a963175172c5)
 figure11.  Interaction sketch of Iteration 3 comment function
