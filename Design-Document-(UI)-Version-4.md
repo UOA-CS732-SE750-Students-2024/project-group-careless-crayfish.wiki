@@ -10,5 +10,8 @@ This wireframe is a basic visual representation of our web page. It contains not
 ## Recommendation flow
 ![image](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/7c823c06-ab65-4c97-bb73-d3de024ab792)
 
-# Vote flow
+## Vote flow
+![image](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/ff96e5e0-c3ed-4c3e-9292-8a213f02d84c)
+
+## Comment function
 ![image](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/ff96e5e0-c3ed-4c3e-9292-8a213f02d84c)
