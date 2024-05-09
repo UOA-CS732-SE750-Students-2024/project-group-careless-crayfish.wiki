@@ -1,4 +1,9 @@
 Welcome to the project-group-careless-crayfish wiki!
+# Our Jira
+We mainly rely on the Jira system to maintain documents and collaborate using tickets. This wiki is a not up-to-date copy of our Jira system and does not contain the latest updates. Please refer https://aucklanduni-team-cs732.atlassian.net/jira/core/projects/CS732/ for latest crayfish team team update. 
+![image](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/8d2f338d-c68f-4946-bfd5-aa5b4fc7c046)
+
+
 # Market Research
 [Market Research Report](/Market-Reseach.md)
 
