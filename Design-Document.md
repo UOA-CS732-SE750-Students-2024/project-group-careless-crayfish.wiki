@@ -13,6 +13,10 @@ These information types represent various aspects of user interaction with the s
 
 
 ![figure2](images/Design-Document.md/2.png)
+
+## Code Structure
+![cs732-infrastructure drawio](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/dff6687f-b64d-46b6-b4fb-b9c310312b52)
+
 figure2. Information Structure Diagram
 
 ## Product Structure
