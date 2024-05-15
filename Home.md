@@ -1,4 +1,8 @@
 Welcome to the project-group-careless-crayfish wiki!
+# Our Service
+![findme-desktop-view](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/475fe06e-03ed-4c48-8c99-0d691e912d14)
+http://ec2-54-252-174-153.ap-southeast-2.compute.amazonaws.com:5000/auth 
+
 # Our Jira
 We mainly rely on the Jira system to maintain documents and collaborate using tickets. This wiki is a not up-to-date copy of our Jira system and does not contain the latest updates. 
 
