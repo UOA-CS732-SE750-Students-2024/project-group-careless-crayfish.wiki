@@ -1,4 +1,6 @@
 Welcome to the project-group-careless-crayfish wiki!
+Please note this Wiki is not up-to-date. Our latest documents are at https://aucklanduni-team-cs732.atlassian.net/
+
 # Our Service
 
 http://ec2-54-252-174-153.ap-southeast-2.compute.amazonaws.com:5000/auth 
