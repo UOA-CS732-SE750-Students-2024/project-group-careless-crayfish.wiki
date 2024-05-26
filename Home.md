@@ -6,7 +6,7 @@ http://ec2-54-252-174-153.ap-southeast-2.compute.amazonaws.com:5000/auth
 ![findme-desktop-view](https://github.com/UOA-CS732-SE750-Students-2024/project-group-careless-crayfish/assets/7004818/475fe06e-03ed-4c48-8c99-0d691e912d14)
 
 # Our Wiki
-https://aucklanduni-team-cs732.atlassian.net/jira/core/projects/CS732/pages
+https://aucklanduni-team-cs732.atlassian.net/jira/core/projects/CS732/pages (Talk to hche407@ to grant you the access)
 
 # Our Jira
 We mainly rely on the Jira system to maintain documents and collaborate using tickets. This wiki is a not up-to-date copy of our Jira system and does not contain the latest updates. 
